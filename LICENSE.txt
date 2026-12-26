@@ -1,0 +1,69 @@
+ZURVAN Handbook (Alpha) — License & Copyright Notice
+Copyright (c) 2026 NIKITATOS. All rights reserved except as explicitly granted below.
+
+================================================================================
+РУССКАЯ ВЕРСИЯ
+================================================================================
+
+1. Предмет прав
+   Настоящая лицензия распространяется на программный код, интерфейс, систему
+   поиска, структуру и интерактивные калькуляторы приложения ZURVAN Handbook
+   (далее — «Приложение»), правообладателем которого является NIKITATOS.
+
+2. Разрешённое использование
+   Правообладатель предоставляет безвозмездное, неисключительное, непередаваемое
+   право использовать Приложение в неизменном виде исключительно для личной
+   профессиональной и справочной инженерной работы.
+
+3. Запрещённые действия (без предварительного письменного согласия NIKITATOS)
+   - Коммерческая продажа, перепродажа, сдача в аренду или сублицензирование
+     Приложения (полностью или частично).
+   - Модификация, переработка, создание производных продуктов на основе кода
+     или интерфейса Приложения.
+   - Удаление или изменение настоящего уведомления об авторских правах и
+     предупреждений об альфа-версии.
+
+4. Права на нормативные стандарты (третьих лиц)
+   Авторские права на оригинальные тексты, таблицы и схемы упомянутых стандартов
+   (включая ת"י 1205 / SII и BS EN 1825-2:2002 / BSI / CEN) принадлежат их
+   соответствующим правообладателям. Справочные выжимки приведены исключительно
+   в информационных целях; при проектировании необходимо использовать официальные
+   издания стандартов.
+
+5. Отказ от гарантий (Альфа-версия)
+   Приложение предоставляется «КАК ЕСТЬ» («AS IS»), без каких-либо гарантий
+   точности или пригодности для конкретных проектных целей. В альфа-версии
+   возможны ошибки и неточности. Пользователь обязан вручную проверять все
+   значения и расчёты по официальным оригиналам стандартов. Правообладатель не
+   несёт ответственности за любые убытки или проектные ошибки, возникшие в связи
+   с использованием Приложения.
+
+================================================================================
+ENGLISH VERSION
+================================================================================
+
+1. Scope of Rights
+   This license governs the software code, user interface, search logic, layout,
+   and interactive calculators of ZURVAN Handbook ("the Application"), owned by
+   NIKITATOS.
+
+2. Permitted Use
+   You are granted a free, non-exclusive, non-transferable license to use the
+   Application unmodified strictly for personal engineering and reference work.
+
+3. Prohibited Actions (without prior written permission from NIKITATOS)
+   - Commercial resale, sublicensing, rental, or bundling into commercial products.
+   - Modification, adaptation, or creation of derivative works from the code or UI.
+   - Removal or alteration of this copyright notice or Alpha-version disclaimers.
+
+4. Third-Party Standards Notice
+   Copyright to the original texts, tables, and figures of referenced standards
+   (including SI 1205 / SII and BS EN 1825-2:2002 / BSI / CEN) remains with their
+   respective publishers. Always consult official published standards for design
+   and compliance work.
+
+5. Disclaimer of Warranty (Alpha Version)
+   The Application is provided "AS IS", without warranty of any kind. Errors and
+   inaccuracies may be present. You must manually verify all values and
+   calculations against the official source standards. NIKITATOS shall not be
+   liable for any damages or engineering errors arising from use of the Application.
