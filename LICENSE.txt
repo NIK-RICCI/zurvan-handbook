@@ -1,5 +1,5 @@
 ZURVAN Handbook (Alpha) — License & Copyright Notice
-Copyright (c) 2026 NIKITATOS. All rights reserved except as explicitly granted below.
+Copyright (c) 2026 NIK_RICCI. All rights reserved except as explicitly granted below.
 
 ================================================================================
 РУССКАЯ ВЕРСИЯ
@@ -8,14 +8,14 @@ Copyright (c) 2026 NIKITATOS. All rights reserved except as explicitly granted b
 1. Предмет прав
    Настоящая лицензия распространяется на программный код, интерфейс, систему
    поиска, структуру и интерактивные калькуляторы приложения ZURVAN Handbook
-   (далее — «Приложение»), правообладателем которого является NIKITATOS.
+   (далее — «Приложение»), правообладателем которого является NIK_RICCI.
 
 2. Разрешённое использование
    Правообладатель предоставляет безвозмездное, неисключительное, непередаваемое
    право использовать Приложение в неизменном виде исключительно для личной
    профессиональной и справочной инженерной работы.
 
-3. Запрещённые действия (без предварительного письменного согласия NIKITATOS)
+3. Запрещённые действия (без предварительного письменного согласия NIK_RICCI)
    - Коммерческая продажа, перепродажа, сдача в аренду или сублицензирование
      Приложения (полностью или частично).
    - Модификация, переработка, создание производных продуктов на основе кода
@@ -45,13 +45,13 @@ ENGLISH VERSION
 1. Scope of Rights
    This license governs the software code, user interface, search logic, layout,
    and interactive calculators of ZURVAN Handbook ("the Application"), owned by
-   NIKITATOS.
+   NIK_RICCI.
 
 2. Permitted Use
    You are granted a free, non-exclusive, non-transferable license to use the
    Application unmodified strictly for personal engineering and reference work.
 
-3. Prohibited Actions (without prior written permission from NIKITATOS)
+3. Prohibited Actions (without prior written permission from NIK_RICCI)
    - Commercial resale, sublicensing, rental, or bundling into commercial products.
    - Modification, adaptation, or creation of derivative works from the code or UI.
    - Removal or alteration of this copyright notice or Alpha-version disclaimers.
@@ -65,5 +65,5 @@ ENGLISH VERSION
 5. Disclaimer of Warranty (Alpha Version)
    The Application is provided "AS IS", without warranty of any kind. Errors and
    inaccuracies may be present. You must manually verify all values and
-   calculations against the official source standards. NIKITATOS shall not be
+   calculations against the official source standards. NIK_RICCI shall not be
    liable for any damages or engineering errors arising from use of the Application.
